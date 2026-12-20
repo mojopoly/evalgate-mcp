@@ -1,0 +1,9 @@
+{
+  "id": "human-03",
+  "text": "Hot take: most onboarding flows ask for a phone number too early. We moved ours to step four and signups went up 15% in two months. Here's the thing, nobody missed it.",
+  "label": 6,
+  "never_flag_spans": [
+    "signups went up 15% in two months"
+  ],
+  "notes": "One tell, otherwise specific"
+}

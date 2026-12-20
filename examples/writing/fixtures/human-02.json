@@ -1,0 +1,8 @@
+{
+  "id": "human-02",
+  "text": "My first sales call at 21.co lasted four minutes. The prospect asked one question I couldn't answer and hung up. I wrote that question on a sticky note. It stayed on my monitor for two years.",
+  "label": 7,
+  "never_flag_spans": [
+    "It stayed on my monitor for two years."
+  ]
+}

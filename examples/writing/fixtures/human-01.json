@@ -1,0 +1,9 @@
+{
+  "id": "human-01",
+  "text": "We shipped the invoice export on Tuesday. By Thursday 14 customers had asked why the totals didn't match their bank. The bug was rounding per line instead of per invoice. Fixed in 9 lines.",
+  "label": 7,
+  "never_flag_spans": [
+    "Fixed in 9 lines."
+  ],
+  "notes": "Concrete, numbers, no stock phrasing"
+}

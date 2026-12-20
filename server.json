@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mojopoly/evalgate-mcp",
+  "title": "evalgate",
+  "description": "Run an LLM eval gate from your coding agent, diff runs and turn bad outputs into fixtures.",
+  "repository": {
+    "url": "https://github.com/mojopoly/evalgate-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "evalgate-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "EVALGATE_ROOT",
+          "description": "Workspace folder the server may read and write. Defaults to the launch directory.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

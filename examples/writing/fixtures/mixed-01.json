@@ -1,0 +1,12 @@
+{
+  "id": "mixed-01",
+  "text": "We cut cloud spend from $41k to $26k a month by deleting three staging environments nobody used. Seamless? No. Two engineers lost a day each.",
+  "expected_range": [
+    4,
+    7
+  ],
+  "never_flag_spans": [
+    "from $41k to $26k a month"
+  ],
+  "notes": "Uses a tell ironically, protected numbers must survive"
+}
